@@ -1,0 +1,6 @@
+{
+  "name": "Aura Artisans",
+  "description": "A luxury single-page landing page for Aura Artisans, a bespoke handmade jewelry brand featuring delicate gold jewelry, custom artisanal gifts, and seamless personalized inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
